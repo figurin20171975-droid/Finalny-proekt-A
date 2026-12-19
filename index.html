@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мастерская «Паяльник» — черновик заявки</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="brand-mark">Мастерская</p>
+      <h1>«Паяльник»</h1>
+      <p class="tagline">Ремонт ноутбуков и электроники. Выберите услугу и соберите черновик заявки.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card" aria-labelledby="form-title">
+      <h2 id="form-title">Черновик заявки</h2>
+      <p class="lead">Учебная версия: черновик остаётся на странице до обновления. Отправка заявки не выполняется.</p>
+
+      <form id="draft-form" novalidate>
+        <fieldset class="services" aria-describedby="services-hint">
+          <legend>Услуга</legend>
+          <p id="services-hint" class="hint">Выберите одну услугу. Цена фиксированная.</p>
+
+          <div class="service-list" id="service-list">
+            <label class="service">
+              <input type="radio" name="service" value="diagnostics">
+              <span class="service-body">
+                <span class="service-name">Диагностика</span>
+                <span class="service-price">900 ₽</span>
+              </span>
+            </label>
+
+            <label class="service">
+              <input type="radio" name="service" value="laptop-cleanup">
+              <span class="service-body">
+                <span class="service-name">Чистка ноутбука</span>
+                <span class="service-price">1 500 ₽</span>
+              </span>
+            </label>
+
+            <label class="service">
+              <input type="radio" name="service" value="software-reinstall">
+              <span class="service-body">
+                <span class="service-name">Переустановка ПО</span>
+                <span class="service-price">1 000 ₽</span>
+              </span>
+            </label>
+
+            <label class="service">
+              <input type="radio" name="service" value="battery-replacement">
+              <span class="service-body">
+                <span class="service-name">Замена батареи</span>
+                <span class="service-price">2 200 ₽</span>
+              </span>
+            </label>
+          </div>
+        </fieldset>
+
+        <p class="current-price" id="current-price" aria-live="polite">
+          <span class="current-price-label">Актуальная цена:</span>
+          <span class="current-price-value" id="current-price-value">услуга не выбрана</span>
+        </p>
+
+        <div class="field">
+          <label for="contact">Контакт</label>
+          <input
+            id="contact"
+            name="contact"
+            type="text"
+            autocomplete="email"
+            placeholder="Телефон или e-mail"
+            aria-describedby="contact-hint contact-status"
+          >
+          <p class="hint" id="contact-hint">Например: +7 900 000-00-00 или master@example.ru</p>
+          <p class="status" id="contact-status" role="status" aria-live="polite"></p>
+        </div>
+
+        <button type="submit" class="btn" id="build-button">Собрать черновик</button>
+      </form>
+    </section>
+
+    <section class="card draft-card" aria-labelledby="draft-title">
+      <h2 id="draft-title">Готовый черновик</h2>
+      <div id="draft" class="draft" aria-live="polite">
+        <p class="draft-empty" id="draft-empty">Черновик пока не собран.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Мастерская «Паяльник» · учебный одностраничный пример · публикация и отправка заявки вне этой версии.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

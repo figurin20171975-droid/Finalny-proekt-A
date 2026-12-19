@@ -1,0 +1,9 @@
+# Исходный текст паспорта проекта: в репозиторий входит PROJECT_BRIEF.md
+/Project_brief.txt
+
+# Служебные файлы Windows, macOS и редакторов
+Thumbs.db
+Desktop.ini
+.DS_Store
+~$*
+*.swp
